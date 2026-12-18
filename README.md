@@ -1,78 +1,35 @@
-<h1 align="center">Hi 👋🏻, I'm Morgane Le Moal</h1>
-<h3 align="center">Full-stack developer currently in a work-study program</br>[Improba x Ada Tech School]</h3>
+# Hi, I'm Morgane 👋
 
-  <h3>🚀 About Me</h3>
-<p>
-I'm a future full-stack developer currently expanding my skills through hands-on experience at Improba, where I'm completing my work-study program as part of my training at Ada Tech School in Paris. </br>
-With a strong foundation in customer service from nine years in a SaaS environment, I've made a career pivot towards web development. </br>
-I'm currently enrolled in an intensive twenty-one-month, certified full-stack web development program, aiming for a qualification equivalent to a bachelor's degree.  </br>
-This program emphasizes independence, adaptability, and collaboration, principles that I actively apply in my day-to-day work at Improba.</p>
+**Full-stack developer at [Improba](https://improba.fr)**, TypeScript from database to UI.
+I also lead projects and act as the team's RGAA accessibility referent, so I care as much about *what* we ship as *how*.
 
-<h3>📫 How to Reach Me</h3>
-<p>
-GitHub: https://github.com/M0nline  </br>
-LinkedIn: https://www.linkedin.com/in/morganelemoal/  </br>
-Email: <a href="mailto:lets.morganise.it@gmail.com" target="_blank">lets.morganise.it@gmail.com</a>
-</p>
+### 💻 What I work on
 
-<h3>🌱 I'm Currently Learning:</h3>
+- **Full-stack web & desktop apps** with Vue 3 / Nuxt / Quasar, NestJS, TypeORM / MikroORM, PostgreSQL / MySQL, GraphQL.
+- **Accessibility**: RGAA / WCAG audits and fixes, accessible forms and components.
+- **Agent-assisted development**: coding agents as part of the team workflow, with shared conventions (`AGENTS.md`), review skills and tests that cover real business flows.
+- **Reliability**: messaging pipelines, security hardening, data quality.
 
-<p align="left">
-<h2 align="left">Back-end</h2>
-<a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/langfr-120px-Node.js_logo.svg.png"
-        alt="nodejs" height="40" /> </a>
-<a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-<a href="https://www.elastic.co" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elastic/elastic-icon.svg" alt="elasticsearch" width="40" height="40"/> </a> 
+### 📌 Featured
 
-<h2 align="left">Front-end</h2>
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img
-        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg"
-        alt="html5" width="40" height="40" /> </a>
-<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img
-        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3"
-        width="40" height="40" /> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg"
-        alt="javascript" width="40" height="40" /> </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg"
-        alt="typescript" width="40" height="40" /> </a>
-  
-   <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> 
-  <a href="https://nuxtjs.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nuxtjs/nuxtjs-icon.svg" alt="nuxtjs" width="40" height="40"/> </a>
-   <a href="https://vuetifyjs.com/en/" target="_blank" rel="noreferrer"> <img src="https://bestofjs.org/logos/vuetify.svg" alt="vuetify" width="40" height="40"/> </a> 
-  <a href="https://quasar.dev/" target="_blank" rel="noreferrer"> <img src="https://cdn.quasar.dev/logo/svg/quasar-logo.svg" alt="quasar" width="40" height="40"/> </a>
-</p>
+- **[ActoGraph v3](https://github.com/Syllll/actograph-v3)**: behavioural observation app (Electron + embedded NestJS API + SQLite, Quasar front-end, shared PixiJS graph engine).
+- **[Ailerons](https://github.com/asso-ailerons)**: apps for a marine conservation nonprofit, built by a small volunteer team I'm part of.
 
-<h2 align="left">Databases</h2>
-<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img
-        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg"
-        alt="mysql" width="40" height="40" /> </a>
-  <a href="https://graphql.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/graphql/graphql-icon.svg" alt="graphql" width="40" height="40"/> </a> 
-<a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img
-        src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg"
-        alt="postgresql" width="40" height="40" /> </a>
+### 🛠️ Stack
 
-<h2 align="left">Tools</h2>
-<a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img
-        src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" /> </a>
-<a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img
-        src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40" /> </a>
-<a href="https://postman.com" target="_blank" rel="noreferrer"> <img
-        src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40" />
-</a>
-<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img
-        src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40" /> </a>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?logo=nuxt&logoColor=white)
+![Quasar](https://img.shields.io/badge/Quasar-1976D2?logo=quasar&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?logo=graphql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?logo=jest&logoColor=white)
 
-</p>
+### 🧭 Background
 
-<p align="center">
-  
-![Morgane's GitHub stats](https://github-readme-stats.vercel.app/api?username=M0nline&show_icons=true&theme=calm)
-
-</p>
-
-<h3 align="left">Connect with me:</h3>
-<a href="https://linkedin.com/in/morganelemoal" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="morganelemoal" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/23440798" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="23440798" height="30" width="40" /></a>
-<a href="https://medium.com/@morgan_lm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@morgan_lm" height="30" width="40" /></a>
-
+9 years implementing SaaS/ERP software for events and music before I moved down the stack. Trained at Ada Tech School (RNCP level 6, application designer-developer), then work-study and now a permanent role at Improba.
